@@ -34,6 +34,9 @@ Thumbs.db
 *.swo
 *~
 
+# Claude Code
+.claude/
+
 # Testing
 .nyc_output/
 
