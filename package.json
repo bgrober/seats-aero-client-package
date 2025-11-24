@@ -46,12 +46,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/briangrober/seats-aero-client-package.git"
+    "url": "https://github.com/bgrober/seats-aero-client-package.git"
   },
   "bugs": {
-    "url": "https://github.com/briangrober/seats-aero-client-package/issues"
+    "url": "https://github.com/bgrober/seats-aero-client-package/issues"
   },
-  "homepage": "https://github.com/briangrober/seats-aero-client-package#readme",
+  "homepage": "https://github.com/bgrober/seats-aero-client-package#readme",
   "engines": {
     "node": ">=18"
   },
