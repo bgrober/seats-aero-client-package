@@ -1,0 +1,43 @@
+# Source files
+src/
+tests/
+__tests__/
+examples/
+
+# Configuration files
+tsconfig.json
+tsup.config.ts
+jest.config.js
+.eslintrc.*
+.prettierrc.*
+.prettierignore
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# Development files
+*.test.ts
+*.spec.ts
+*.md
+!README.md
+!CHANGELOG.md
+
+# Coverage and logs
+coverage/
+*.log
+
+# Environment and git
+.env*
+.git/
+.gitignore
+.gitattributes
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+.DS_Store
+*.tgz
